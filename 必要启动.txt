@@ -1,0 +1,7 @@
+npm run dev
+# 方式1：编译后运行（稳定）
+npx tsc -p tsconfig.node.json
+node dist/node/server.js
+
+# 方式2：开发热启动（无需编译）
+npx ts-node --project tsconfig.node.json server.ts
